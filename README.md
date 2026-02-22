@@ -1,16 +1,17 @@
-## Hi there 👋
+## 最新地址发布
 
-<!--
-**gpkp01/gpkp01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**官网最新地址更新于 2026年2月22日**  
 
-Here are some ideas to get you started:
+🔗 **最新地址**: [https://gqkp.yidajichang.top](https://gqkp.yidajichang.top)  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 官方联系方式
+
+📢 **Telegram频道**: [https://t.me/gqkp_vip](https://t.me/gqkp_vip)  
+
+💼 **官方客服TG**: [https://t.me/gqfly](https://t.me/gqfly)  
+
+📧 **官方邮箱**: gqkp2026@hotmail.com
+
+---
+
+*最后更新: 2026年2月22日*
